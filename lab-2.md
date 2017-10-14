@@ -20,4 +20,4 @@ Tie toe games
 
 Resources.com
 https://www.tutorialspoint.com/
-https://developers.google.com/maps/get-started/
+https://developer.github.com/v3/
